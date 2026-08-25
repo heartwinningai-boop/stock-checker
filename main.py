@@ -11,7 +11,7 @@ app = Flask(__name__)
 # LOYVERSE_ACCESS_TOKEN แล้วปล่อยบรรทัดด้านล่างนี้ไว้แบบเดิมได้เลย
 # ถ้าไม่ได้ใช้ Secrets ให้แทนที่ข้อความในเครื่องหมายคำพูดด้วย Token ของคุณตรง ๆ
 # ============================================================
-LOYVERSE_ACCESS_TOKEN = os.environ.get("LOYVERSE_ACCESS_TOKEN", "ใส่ Access Token ของคุณตรงนี้")
+LOYVERSE_ACCESS_TOKEN = os.environ.get("LOYVERSE_ACCESS_TOKEN", "e1aff7fda7eb4e2ea23702876ba2d9cf")
 
 # ถ้ามีหลายสาขาและอยากดูแค่สาขาเดียว ใส่ store_id ตรงนี้ ถ้าอยากเห็นทุกสาขารวมกัน ปล่อยเป็น None
 STORE_ID = None
